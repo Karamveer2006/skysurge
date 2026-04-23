@@ -1,0 +1,160 @@
+*{
+    font-family: sans-serif;
+}
+.nav{
+    display: flex;
+    justify-content: space-around;
+    height: 108px;
+}
+.nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    padding: 10px;
+    font-weight: 500;
+}
+.contact a{
+    display: block;
+    line-height: 15px;
+    font-size: 15px;
+    padding-left: 50px;
+}
+.links{
+    margin-top: 40px;
+}
+.contact{
+    border-left: 1px solid rgb(210, 202, 202);
+}
+.nav pre{
+    margin: 0px;
+}
+.contact a:hover{
+    color:orange;
+    transition: ease-in-out;
+}
+.links a{
+
+    transition:all 1s ease-in-out;
+}
+.con{
+    background-image: url(/images/hero-1.jpg);
+    display: flex;
+    background-size:cover;
+    
+    
+}
+.text{
+    width: 900px;
+    height: 550px;
+    padding: 40px;
+    margin-left: 15px;
+}
+.row{
+    width: 45%;
+}
+.text h3{
+    font-size: 32px;
+}
+.text h2{
+    font-size: 64px;
+}
+.text p{
+    color: rgb(65, 63, 63);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 30px;
+}
+.text button{
+    background: orange;
+    border: none;
+    font-size: 18px;
+    padding: 15px 25px 15px 25px;
+    margin-top: 30px;
+}
+.text button:hover{
+    background: black;
+    color: white;
+    transition: all 0.2s ease-in-out 0s;
+}
+.about{
+    padding: 80px 100px;
+    display: flex;
+}
+.img img{
+    border-radius: 15px;
+}
+.bp{
+    display: flex;
+    justify-content: space-between;
+}
+.exp{
+    padding-left: 60px;
+}
+.exp h3{
+    color: gray;
+    text-decoration: underline;
+}
+.bp h3{
+    color: black;
+    text-decoration: none;
+  }
+  .emg{
+    font-size: 40px;
+    transform: translate(-8px,15px);
+  }
+  .exp span{
+    color: orange;
+  }
+  .exp h2{
+    font-size: 56px;
+  }
+  .exp p{
+    color: gray;
+    line-height: 24px;
+    font-size: 16px;
+  }
+  .pvd h2{
+   font-size: 52px;
+   text-align: center;
+   padding-top: 100px;
+  }
+  .consultancy{
+    display: flex;
+    justify-content: space-around;
+    margin-left: 70px;
+    margin-right: 70px;
+    align-self: center;
+    padding-bottom:100px;;
+  }
+  .pvd{
+    background-color: #f6f6f6;
+    border-top-right-radius: 100px;
+    border-top-left-radius: 100px;
+    
+  }
+  .consultancy div{
+    background-color: white;
+    padding-right: 35px;
+    padding-left: 25px;
+  }
+  .consultancy h3{
+    font-size: 24px;
+  }
+  .consultancy p{
+    font-size: 16px;
+  }
+  .consultancy span{
+    z-index: 1;
+  }
+  .wcs h2{
+   font-size: 52px;
+   text-align: center;
+   padding-top: 100px;
+  }
+  .cmt{
+    width: 70%;
+    margin-left: 15%;
+    box: shadow 2px black;
+  }
+    
+  
